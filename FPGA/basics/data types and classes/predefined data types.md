@@ -1,0 +1,4 @@
+there are three main types of predefined data types
+1. **Standard types:** these are included in the *STANDARD* package and are  for general internal use. Some common examples are Booleans and arithmetic's
+2. **Standard Logic:** included in the std_logic_1164 package. This is the recommended package for implementing standard logic circuits. and also for representing ports (logic or arithmetic)of any circuit
+3. **unsinged and Signed types:** included in the numeric_std package. This package is recommended to be used for when you need to use unsigned and signed numbers. Recommended for arithmetic circuits that operate with integers
